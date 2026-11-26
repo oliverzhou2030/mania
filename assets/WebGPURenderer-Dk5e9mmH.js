@@ -1,0 +1,1 @@
+export{r as WebGPURenderer}from"./routes-DZV0J_Dh.js";
